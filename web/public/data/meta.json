@@ -1896,9 +1896,149 @@
    "format": "Новый",
    "genre": "Игра",
    "duration": "00:20:29",
+   "category": "Боевик",
+   "release_date": "2026-10-07",
+   "ref_release_date": "2026-10-07"
+  },
+  {
+   "episode": "Gears of War: E-day - обсуждаем горячий приквел, вернувший серию к истокам",
+   "short": "Gears of War: E-day ",
+   "format": "Новый",
+   "genre": "Игра",
+   "duration": "01:05:37",
+   "category": "Боевик",
+   "release_date": "2026-10-13",
+   "ref_release_date": "2026-10-12"
+  },
+  {
+   "episode": "«Фонари»: мнение о приземленном неовестерне DC в духе «Настоящего детектива»",
+   "short": "Фонари",
+   "format": "Новый",
+   "genre": "Сериал",
+   "duration": "00:17:01",
+   "category": "Супергероика",
+   "release_date": "2026-10-24",
+   "ref_release_date": "2026-10-14"
+  },
+  {
+   "episode": "Star Wars: Galactic Racer: галактические гонки во вселенной «Звездных войн» от авторов Burnout",
+   "short": "Galactic Racer",
+   "format": "Новый",
+   "genre": "Игра",
+   "duration": "00:11:20",
+   "category": "Гонка",
+   "release_date": "2026-10-24",
+   "ref_release_date": "2026-10-19"
+  },
+  {
+   "episode": "«Глубина»: лавкрафтовские «Очень странные дела» со звездой «Факультета»",
+   "short": "Глубина",
+   "format": "Новый",
+   "genre": "Сериал",
+   "duration": "00:45:48",
+   "category": "Ужасы",
+   "release_date": "2026-10-23",
+   "ref_release_date": "2026-10-21"
+  },
+  {
+   "episode": "«Хрустальное озеро»: возвращение культовой хоррор-франшизы про Джейсона Вурхиза",
+   "short": "Хрустальное озеро",
+   "format": "Новый",
+   "genre": "Сериал",
+   "duration": "00:42:28",
+   "category": "Ужасы",
+   "release_date": "2026-10-26",
+   "ref_release_date": "2026-10-26"
+  },
+  {
+   "episode": "«Бухта вдов»: комедийный хоррор, ставший хитом года",
+   "short": "Бухта вдов",
+   "format": "Новый",
+   "genre": "Сериал",
+   "duration": "00:38:12",
+   "category": "Ужасы",
+   "release_date": "2026-10-28",
+   "ref_release_date": "2026-10-28"
+  },
+  {
+   "episode": "«Варвар»: инди-хоррор и первый режиссерский дебют автора «Обитель зла» и «Орудий»",
+   "short": "Варвар",
+   "format": "Новый",
+   "genre": "Фильм",
+   "duration": "00:22:44",
+   "category": "Ужасы",
+   "release_date": null,
+   "ref_release_date": "2026-10-30"
+  },
+  {
+   "episode": "«Кэрри»: новая экранизация культовой книги Стивена Кинга",
+   "short": "Кэрри",
+   "format": "Новый",
+   "genre": "Сериал",
+   "duration": "00:11:52",
+   "category": "Ужасы",
+   "release_date": null,
+   "ref_release_date": "2026-11-02"
+  },
+  {
+   "episode": "«Ларек на улице Ленина» / Dreadmoor / Проект «Север»: делимся впечатлениями от демок",
+   "short": "Демки",
+   "format": "Новый",
+   "genre": "Игра",
+   "duration": "01:11:52",
+   "category": "Симулятор",
+   "release_date": null,
+   "ref_release_date": "2026-11-04"
+  },
+  {
+   "episode": "«Гангстерленд» 2 сезон: обсуждаем один из лучших криминальных сериалов",
+   "short": "Гангстерленд 2",
+   "format": "Новый",
+   "genre": "Сериал",
+   "duration": "00:45:35",
+   "category": "Криминал",
+   "release_date": null,
+   "ref_release_date": "2026-11-09"
+  },
+  {
+   "episode": "«Братья»: мнение о мета-комедии с Макконахи и Харрельсеном",
+   "short": "Братья",
+   "format": "Новый",
+   "genre": "Сериал",
+   "duration": "00:08:03",
+   "category": "Комедия",
+   "release_date": null,
+   "ref_release_date": "2026-11-11"
+  },
+  {
+   "episode": "The Legend of Zelda: Ocarina of Time. Обсуждение ремейка культовой классики",
+   "short": "Зельда",
+   "format": "Новый",
+   "genre": "Игра",
+   "duration": "00:49:29",
    "category": "Приключение",
    "release_date": null,
-   "ref_release_date": "2026-10-07"
+   "ref_release_date": "2026-11-16"
+  },
+  {
+   "episode": "GTA: отношение к серии, любимые части и ожидания от GTA 6",
+   "short": "GTA мнение",
+   "format": "Новый",
+   "genre": "Игра",
+   "duration": "00:47:18",
+   "category": "Криминал",
+   "release_date": null,
+   "ref_release_date": "2026-11-18"
+  },
+  {
+   "episode": "«Сердце зверя»: кино о дружбе Брэда Питта и собаки",
+   "short": "Сердце зверя",
+   "format": "Новый",
+   "genre": "Фильм",
+   "duration": "00:24:23",
+   "category": "Триллер",
+   "release_date": null,
+   "ref_release_date": "2026-11-20"
   }
  ],
  "formats": [
@@ -1914,9 +2054,9 @@
   "Личный"
  ],
  "date_min": "2024-11-13",
- "date_max": "2026-10-06",
- "record_count": 21700,
- "episode_count": 190,
+ "date_max": "2026-10-29",
+ "record_count": 22434,
+ "episode_count": 204,
  "important_dates": [
   {
    "date": "2025-05-19",
@@ -1931,6 +2071,6 @@
    "dash": "dot"
   }
  ],
- "generated_at": "2026-10-08T22:10:15",
+ "generated_at": "2026-11-24T18:30:18",
  "version": 1
 }
