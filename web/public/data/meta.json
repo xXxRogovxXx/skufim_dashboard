@@ -1967,7 +1967,7 @@
    "genre": "Фильм",
    "duration": "00:22:44",
    "category": "Ужасы",
-   "release_date": null,
+   "release_date": "2026-10-31",
    "ref_release_date": "2026-10-30"
   },
   {
@@ -1977,7 +1977,7 @@
    "genre": "Сериал",
    "duration": "00:11:52",
    "category": "Ужасы",
-   "release_date": null,
+   "release_date": "2026-11-02",
    "ref_release_date": "2026-11-02"
   },
   {
@@ -1987,7 +1987,7 @@
    "genre": "Игра",
    "duration": "01:11:52",
    "category": "Симулятор",
-   "release_date": null,
+   "release_date": "2026-11-05",
    "ref_release_date": "2026-11-04"
   },
   {
@@ -1997,7 +1997,7 @@
    "genre": "Сериал",
    "duration": "00:45:35",
    "category": "Криминал",
-   "release_date": null,
+   "release_date": "2026-11-11",
    "ref_release_date": "2026-11-09"
   },
   {
@@ -2007,7 +2007,7 @@
    "genre": "Сериал",
    "duration": "00:08:03",
    "category": "Комедия",
-   "release_date": null,
+   "release_date": "2026-11-11",
    "ref_release_date": "2026-11-11"
   },
   {
@@ -2017,7 +2017,7 @@
    "genre": "Игра",
    "duration": "00:49:29",
    "category": "Приключение",
-   "release_date": null,
+   "release_date": "2026-11-19",
    "ref_release_date": "2026-11-16"
   },
   {
@@ -2027,7 +2027,7 @@
    "genre": "Игра",
    "duration": "00:47:18",
    "category": "Криминал",
-   "release_date": null,
+   "release_date": "2026-11-19",
    "ref_release_date": "2026-11-18"
   },
   {
@@ -2037,7 +2037,7 @@
    "genre": "Фильм",
    "duration": "00:24:23",
    "category": "Триллер",
-   "release_date": null,
+   "release_date": "2026-11-21",
    "ref_release_date": "2026-11-20"
   }
  ],
@@ -2054,8 +2054,8 @@
   "Личный"
  ],
  "date_min": "2024-11-13",
- "date_max": "2026-10-29",
- "record_count": 22434,
+ "date_max": "2026-11-24",
+ "record_count": 23075,
  "episode_count": 204,
  "important_dates": [
   {
@@ -2071,6 +2071,6 @@
    "dash": "dot"
   }
  ],
- "generated_at": "2026-11-24T18:30:18",
+ "generated_at": "2026-11-25T17:41:02",
  "version": 1
 }
