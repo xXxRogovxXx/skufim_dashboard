@@ -2077,7 +2077,7 @@
    "genre": "Мультфильм",
    "duration": "00:11:21",
    "category": "Приключение",
-   "release_date": null,
+   "release_date": "2026-12-15",
    "ref_release_date": "2026-12-14"
   },
   {
@@ -2087,7 +2087,7 @@
    "genre": "Фильм",
    "duration": "00:41:50",
    "category": "Супергероика",
-   "release_date": null,
+   "release_date": "2026-12-17",
    "ref_release_date": "2026-12-16"
   },
   {
@@ -2097,8 +2097,28 @@
    "genre": "Фильм",
    "duration": "00:29:43",
    "category": "Драма",
-   "release_date": null,
+   "release_date": "2026-12-18",
    "ref_release_date": "2026-12-18"
+  },
+  {
+   "episode": "«Как ограбить банк»: новый фильм Дэвида Литча про грабителей-блогеров",
+   "short": "Как ограбить банк",
+   "format": "Новый",
+   "genre": "Фильм",
+   "duration": "00:34:14",
+   "category": "Криминал",
+   "release_date": "2026-12-22",
+   "ref_release_date": "2026-12-21"
+  },
+  {
+   "episode": "«Тело» и «У меня очень плохое предчувствие»",
+   "short": "Тело/Предчувствие",
+   "format": "Новый",
+   "genre": "Сериал",
+   "duration": "00:17:25",
+   "category": "Драма",
+   "release_date": null,
+   "ref_release_date": "2026-12-25"
   }
  ],
  "formats": [
@@ -2114,9 +2134,9 @@
   "Личный"
  ],
  "date_min": "2024-11-13",
- "date_max": "2026-12-14",
- "record_count": 23941,
- "episode_count": 210,
+ "date_max": "2026-12-23",
+ "record_count": 24303,
+ "episode_count": 212,
  "important_dates": [
   {
    "date": "2025-05-19",
@@ -2131,6 +2151,6 @@
    "dash": "dot"
   }
  ],
- "generated_at": "2026-12-17T20:25:41",
+ "generated_at": "2026-12-27T10:52:54",
  "version": 1
 }
